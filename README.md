@@ -11,7 +11,11 @@ A frontend AI engineer project demonstrating modern web development practices wi
 
 ## Description
 
-FlyRank is a project built with best practices for frontend development, focusing on clean code, proper documentation, and AI-assisted workflows.
+FlyRank is currently a setup scaffold for the capstone brief, focused on clean documentation, repository conventions, and AI-assisted workflows.
+
+## Status
+
+This repository is ready for code to be added on top of the existing setup files.
 
 ## Getting Started
 
