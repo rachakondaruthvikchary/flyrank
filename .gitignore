@@ -10,6 +10,7 @@ yarn-error.log
 
 # IDE & Editor
 .vscode/
+.vscode-test/
 .idea/
 *.swp
 *.swo
@@ -21,6 +22,7 @@ dist/
 build/
 .next/
 out/
+coverage/
 
 # OS
 Thumbs.db
